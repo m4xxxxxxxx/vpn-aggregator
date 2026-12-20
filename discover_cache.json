@@ -1,324 +1,4 @@
 {
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/mahsanet/_mtn_sub_3.yaml": {
-  "ts": 1797441256.6777773,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/gheychiamoozesh.yaml": {
-  "ts": 1797441256.880476,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/Surfboardv2ray_bugfix.yaml": {
-  "ts": 1797441256.8804848,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/mahsanet/_mci_sub_4.yaml": {
-  "ts": 1797441256.8804889,
-  "count": 12
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/AzadNetCH/Clash/AzadNet.txt.yaml": {
-  "ts": 1797441256.8804948,
-  "count": 91
- },
- "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt": {
-  "ts": 1797441256.8804994,
-  "count": 162
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/MatinGhanbari/-super-sub.yaml": {
-  "ts": 1797441256.8844206,
-  "count": 142
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/10ium/base64-encoder/Surfboardv2ray/_mahsa.yaml": {
-  "ts": 1797441256.884429,
-  "count": 39
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/darkvpn.yaml": {
-  "ts": 1797441256.8844342,
-  "count": 0
- },
- "https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/13.txt": {
-  "ts": 1797441256.884439,
-  "count": 220
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/mixed.yaml": {
-  "ts": 1797441257.0874424,
-  "count": 1
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/mahdibland/SSAggregator/sub/sub_merge_yaml.yml.yaml": {
-  "ts": 1797441257.087464,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Barabama_clashmeta.yaml": {
-  "ts": 1797441257.0874717,
-  "count": 637
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/10ium_V2Hub3_shadowsocks.yaml": {
-  "ts": 1797441257.1017509,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/FreedomGuard_Finder_configs.yaml": {
-  "ts": 1797441257.101759,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Surfboardv2ray/TGParse/splitted/mixed.yaml": {
-  "ts": 1797441257.1017642,
-  "count": 2707
- },
- "https://pypi.org/project/PyGithub/": {
-  "ts": 1797441257.1017685,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/mahsanet/_mtn_sub_1.yaml": {
-  "ts": 1797441257.101772,
-  "count": 13
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/vpnclashfa-backup/MirrorMan/v2nodes.b64.yaml": {
-  "ts": 1797441257.3865287,
-  "count": 373
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/tristan-deng_MyNodes.yaml": {
-  "ts": 1797441257.3865356,
-  "count": 0
- },
- "https://raw.githubusercontent.com/pctaha501-create/FreeVPN-Subscription-Mirror/main/output/status.json": {
-  "ts": 1797441257.3865395,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/hamedp-71_openproxylist.yaml": {
-  "ts": 1797441257.3865457,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/ndsphonemy/_lt-sub.yaml": {
-  "ts": 1797441257.386549,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/HiN-VPN/subscription/hiddify/vmess.yaml": {
-  "ts": 1797441257.3865519,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/SubConfigShuffler/maimengmeng_cloudflare.txt.yaml": {
-  "ts": 1797441257.386555,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/MirrorMan/Danialsamadi_v2go_custom.b64.yaml": {
-  "ts": 1797441257.386558,
-  "count": 310
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/HiN-VPN/subscription/hiddify/trojan.yaml": {
-  "ts": 1797441257.3865616,
-  "count": 0
- },
- "https://pypi.org/project/aiofiles/": {
-  "ts": 1797441257.3865645,
-  "count": 0
- },
- "https://bsky.app/profile/megavpnhub.bsky.social/post/3n4sd4yjfdq2q": {
-  "ts": 1797441257.4290946,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/miladtahanian_config.yaml": {
-  "ts": 1797441257.4291012,
-  "count": 22
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Surfboardv2ray/_ipv6.yaml": {
-  "ts": 1797441257.429105,
-  "count": 16
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Surfboardv2ray/TGParse/splitted/ss.yaml": {
-  "ts": 1797441257.7255118,
-  "count": 1763
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/itsyebekhe/PSG/lite/subscriptions/clash/vmess.yaml": {
-  "ts": 1797441257.725519,
-  "count": 11
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/ss.txt.yaml": {
-  "ts": 1797441257.7255235,
-  "count": 711
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/firefoxmmx2.yaml": {
-  "ts": 1797441257.725527,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/HiN-VPN/subscription/base64/ss.yaml": {
-  "ts": 1797441257.72553,
-  "count": 150
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/ss.txt.yaml": {
-  "ts": 1797441257.7255335,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/66_42_50_118.yaml": {
-  "ts": 1797441257.725536,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/v2ray_hidify.yaml": {
-  "ts": 1797441257.7255416,
-  "count": 40
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/maimengmeng_500.yaml": {
-  "ts": 1797441257.7255442,
-  "count": 59
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/MirrorMan/hamedp-71_Trojan_hp.b64.yaml": {
-  "ts": 1797441257.7255468,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/mahsanet_mci_sub_4.yaml": {
-  "ts": 1797441257.72555,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/vpnclashfa-backup/SubConfigShuffler/MahsaNetConfigTopic.txt.yaml": {
-  "ts": 1797441257.7255535,
-  "count": 16
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/hamedp-71_openproxylist.yaml": {
-  "ts": 1797441257.7255595,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/HiN-VPN/subscription/source/base64/v2ray1_ng.yaml": {
-  "ts": 1797441257.7255654,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/SubConfigShuffler/10ium_V2Hub_merged_cloudflare.txt.yaml": {
-  "ts": 1797441257.725569,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/theGreatPeter_nodes.yaml": {
-  "ts": 1797441257.7368429,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/10ium_V2RayAggregator-Eternity.yaml": {
-  "ts": 1797441257.7368503,
-  "count": 86
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/ResistalProxy_server.yaml": {
-  "ts": 1797441257.7544744,
-  "count": 46
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Mosifree/_Vmess.yaml": {
-  "ts": 1797441257.7544801,
-  "count": 44
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/V2Hub3/shadowsocks.yaml": {
-  "ts": 1797441257.8368828,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/10ium/HiN-VPN/subscription/hiddify/mix.yaml": {
-  "ts": 1797441257.9931052,
-  "count": 68
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/MirrorMan/gheychiamoozesh.b64.yaml": {
-  "ts": 1797441257.993113,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/_ss_iran.yaml": {
-  "ts": 1797441257.9931166,
-  "count": 483
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/10ium_Aggregator.yaml": {
-  "ts": 1797441257.99312,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/SnapdragonLee_clash_config_extra_US.yaml": {
-  "ts": 1797441257.9931242,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/hfarahani_pr.yaml": {
-  "ts": 1797441257.9931276,
-  "count": 15
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/Barabama_clashmeta.yaml": {
-  "ts": 1797441258.105638,
-  "count": 374
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/liketolivefree_sub.yaml": {
-  "ts": 1797441258.1056445,
-  "count": 35
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/FreedomGuard/_Finder_configs.yaml": {
-  "ts": 1797441258.1056476,
-  "count": 0
- },
- "https://raw.githubusercontent.com/pctaha501-create/FreeVPN-Subscription-Mirror/main/output/v2ray-base64.txt": {
-  "ts": 1797441258.1056507,
-  "count": 1826
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/rb360full_Reza-Collection.yaml": {
-  "ts": 1797441258.1056533,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/roosterkid/_V2RAY_RAW.yaml": {
-  "ts": 1797441258.105658,
-  "count": 132
- },
- "https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt": {
-  "ts": 1797441258.105661,
-  "count": 10
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/freedomnet25500_free.yaml": {
-  "ts": 1797441258.1056638,
-  "count": 44
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/Surfboardv2ray/_bugfix.yaml": {
-  "ts": 1797441258.1056664,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/vpnclashfa-backup/MirrorMan/Danialsamadi_v2go_custom.b64.yaml": {
-  "ts": 1797441258.105669,
-  "count": 109
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/HiN-VPN/subscription/hiddify/vmess.yaml": {
-  "ts": 1797441258.1056721,
-  "count": 68
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/lagzian_meta.yaml": {
-  "ts": 1797441258.1056747,
-  "count": 34
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/mahsanet/_mci_sub_4.yaml": {
-  "ts": 1797441258.1056774,
-  "count": 23
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/itsyebekhe_mix.yaml": {
-  "ts": 1797441258.1787512,
-  "count": 131
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/money.yaml": {
-  "ts": 1797441258.2369277,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/AzadNet/-t.me.yaml": {
-  "ts": 1797441258.263866,
-  "count": 470
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/10ium/HiN-VPN/subscription/hiddify/ss.yaml": {
-  "ts": 1797441258.2638733,
-  "count": 150
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/rb360full_Reza-2.yaml": {
-  "ts": 1797441258.2638779,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/v2ray_hidify.yaml": {
-  "ts": 1797441258.2638843,
-  "count": 26
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/itsyebekhe/PSG/subscriptions/clash/vmess.yaml": {
-  "ts": 1797441258.27898,
-  "count": 20
- },
- "https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/17.txt": {
-  "ts": 1797441258.4661543,
-  "count": 224
- },
- "https://raw.githubusercontent.com/cyrusalbert/ArashOnline/refs/heads/main/chains.json#ArashOnline-Chain": {
-  "ts": 1797441258.4661632,
-  "count": 0
- },
- "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/rb360full_Reza-2.yaml": {
-  "ts": 1797441258.4661665,
-  "count": 42
- },
  "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/roosterkid_v2ray.txt.yaml": {
   "ts": 1797534038.0337918,
   "count": 72
@@ -958,5 +638,325 @@
  "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/ndsphonemy/_hys-tuic.yaml": {
   "ts": 1797637353.0462978,
   "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/ndsphonemy/_my.yaml": {
+  "ts": 1797728314.4494264,
+  "count": 33
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/Surfboardv2ray_bugfix.yaml": {
+  "ts": 1797728314.4494374,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/MatinGhanbari/v2ray-configs/super-sub.txt.yaml": {
+  "ts": 1797728314.4508421,
+  "count": 194
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/vpnclashfa-backup/MirrorMan/MatinGhanbari_v2ray-configs-super-sub.b64.yaml": {
+  "ts": 1797728314.4508493,
+  "count": 81
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/10ium/base64-encoder/FreedomGuard/_Finder_configs.yaml": {
+  "ts": 1797728314.4508536,
+  "count": 21
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/10ium_V2Hub_merged_cloudflare.txt.yaml": {
+  "ts": 1797728314.4508567,
+  "count": 27
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/rayan_proxy.yaml": {
+  "ts": 1797728314.4508593,
+  "count": 63
+ },
+ "https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/3.txt": {
+  "ts": 1797728314.5469134,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/ermaozi.yaml": {
+  "ts": 1797728314.5469198,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/10ium/HiN-VPN/subscription/source/base64/v2ray1_ng.yaml": {
+  "ts": 1797728314.5469244,
+  "count": 89
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/anaer.yaml": {
+  "ts": 1797728314.546928,
+  "count": 512
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/10ium/base64-encoder/shabane/_ss.yaml": {
+  "ts": 1797728314.5469353,
+  "count": 99
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/vpnclashfa-backup/MirrorMan/v2nodes.b64.yaml": {
+  "ts": 1797728314.5520625,
+  "count": 373
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/MirrorMan/MatinGhanbari_v2ray-configs-super-sub.b64.yaml": {
+  "ts": 1797728314.5520673,
+  "count": 184
+ },
+ "https://raw.githubusercontent.com/YawStar/Proxy-Hunter/refs/heads/main/configs/xray_loadbalanced_config.json": {
+  "ts": 1797728314.5520785,
+  "count": 0
+ },
+ "https://telegra.ph/mega-vpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-17122026-12-17": {
+  "ts": 1797728314.8652518,
+  "count": 0
+ },
+ "https://vc.ru/services/3313228-pochemu-klassicheskii-vpn-ne-rabotaet-na-mobilnom-internete-lte-v-2026-godu-i-kak-spasaet-svyazka-vless-reality-xhttp-cherez-cdn": {
+  "ts": 1797728315.0031066,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/MatinGhanbari/_v2ray-configs-super-sub.yaml": {
+  "ts": 1797728315.0031128,
+  "count": 147
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/mahsanet/_mtn_sub_3.yaml": {
+  "ts": 1797728315.0031161,
+  "count": 13
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/maimengmeng.txt.yaml": {
+  "ts": 1797728315.0031188,
+  "count": 254
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/10ium_V2ray_Config_vmess_cloudflare.txt.yaml": {
+  "ts": 1797728315.0031211,
+  "count": 28
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/ndsphonemy/_my.yaml": {
+  "ts": 1797728315.0031242,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/mahsanet_mtn_sub_3.yaml": {
+  "ts": 1797728315.0031278,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/itsyebekhe/PSG/lite/subscriptions/clash/vmess.yaml": {
+  "ts": 1797728315.0031302,
+  "count": 15
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/HiN-VPN/subscription/base64/trojan.yaml": {
+  "ts": 1797728315.0031326,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/mixed.yaml": {
+  "ts": 1797728315.003135,
+  "count": 1
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/MatinGhanbari/-super-sub.yaml": {
+  "ts": 1797728315.0031378,
+  "count": 194
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/maimengmeng/000.yaml": {
+  "ts": 1797728315.0031404,
+  "count": 170
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/SubConfigShuffler/maimengmeng_cloudflare.txt.yaml": {
+  "ts": 1797728315.0031428,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/muma16fx_netlify_app.yaml": {
+  "ts": 1797728315.003145,
+  "count": 17
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/Surfboardv2ray/TGParse/mixed.yaml": {
+  "ts": 1797728315.0031471,
+  "count": 1935
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/10ium_vmess_iran.txt.yaml": {
+  "ts": 1797728315.0031493,
+  "count": 650
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/ebrasha_lite.yaml": {
+  "ts": 1797728315.0031517,
+  "count": 51
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/mahsanet/_mci_sub_1.yaml": {
+  "ts": 1797728315.0031536,
+  "count": 0
+ },
+ "https://telegra.ph/mega-vpn-vpnsmegabot-Rabochie-klyuchi-VLESS-Reality-i-obhod-Belyh-Spiskov-18122026-12-18": {
+  "ts": 1797728315.003173,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/lagzian_mix.yaml": {
+  "ts": 1797728315.003176,
+  "count": 25
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/SubConfigShuffler/itsyebekhe_PSG_mix_cloudflare.txt.yaml": {
+  "ts": 1797728315.0031788,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/16.txt": {
+  "ts": 1797728315.0031807,
+  "count": 20
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/SnapdragonLee_clash_config_extra_US.yaml": {
+  "ts": 1797728315.0031831,
+  "count": 39
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/shabane/_trojan.yaml": {
+  "ts": 1797728315.0031848,
+  "count": 27
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/rb360full_Reza-2.yaml": {
+  "ts": 1797728315.0031872,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/Ruk1ng001.yaml": {
+  "ts": 1797728315.0031896,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/maimengmeng.yaml": {
+  "ts": 1797728315.003192,
+  "count": 58
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/MatinGhanbari_v2ray-configs-super-sub.yaml": {
+  "ts": 1797728315.003194,
+  "count": 69
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/mahsa-sub_4.yaml": {
+  "ts": 1797728315.0031967,
+  "count": 24
+ },
+ "https://img.shields.io/badge/Telegram-@V2HUBIR-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white": {
+  "ts": 1797728315.0031986,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/MatinGhanbari/v2ray-configs/subscriptions/filtered/subs/ss.txt.yaml": {
+  "ts": 1797728315.0032005,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/hamedp-71_Trojan_hp.yaml": {
+  "ts": 1797728315.0032027,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/mahsa-sub_3.yaml": {
+  "ts": 1797728315.0032048,
+  "count": 19
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/hamedp-71_hp.yaml": {
+  "ts": 1797728315.003207,
+  "count": 146
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/10ium/base64-encoder/wudongdefeng_list_raw.yaml": {
+  "ts": 1797728315.0032086,
+  "count": 276
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/ndsphonemy/_default.yaml": {
+  "ts": 1797728315.0032105,
+  "count": 500
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/10ium_trojan_iran.yaml": {
+  "ts": 1797728315.0032132,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Barabama_clashmeta.yaml": {
+  "ts": 1797728315.0032153,
+  "count": 453
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/FreedomGuard/_Finder_configs.yaml": {
+  "ts": 1797728315.0032172,
+  "count": 181
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/vpnclashfa-backup/SubConfigShuffler/maimengmeng.txt.yaml": {
+  "ts": 1797728315.003219,
+  "count": 12
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/Mosifree_SS.yaml": {
+  "ts": 1797728315.0032208,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/10ium/HiN-VPN/subscription/base64/ss.yaml": {
+  "ts": 1797728315.0032227,
+  "count": 173
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/mahsanet/_mtn_sub_1.yaml": {
+  "ts": 1797728315.0032246,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/MirrorMan/hamedp-71_Trojan_hp.b64.yaml": {
+  "ts": 1797728315.0032263,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/mahsanet_mtn_sub_4.yaml": {
+  "ts": 1797728315.0032287,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/SnapdragonLee_clash_config_extra_US.yaml": {
+  "ts": 1797728315.0032308,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/v2ray_hidify.yaml": {
+  "ts": 1797728315.0032327,
+  "count": 26
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/freedomnet25500_ss.yaml": {
+  "ts": 1797728315.0032344,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/base64-encoder/Surfboardv2ray/_US.yaml": {
+  "ts": 1797728315.0032365,
+  "count": 172
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/vpnclashfa-backup/SubConfigShuffler/10ium_V2ray_Config_trojan_cloudflare.txt.yaml": {
+  "ts": 1797728315.0032382,
+  "count": 158
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/V2Hub3/trojan.yaml": {
+  "ts": 1797728315.0609326,
+  "count": 124
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/Rayan-Config_H-I.yaml": {
+  "ts": 1797728315.0609384,
+  "count": 63
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/10ium/V2RayAggregator/Eternity.yml.yaml": {
+  "ts": 1797728315.060941,
+  "count": 201
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/ss/voken100g/_recent.yaml": {
+  "ts": 1797728315.0609434,
+  "count": 5
+ },
+ "https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_configs.txt": {
+  "ts": 1797728315.5766547,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/Surfboardv2ray/TGParse/splitted/ss.yaml": {
+  "ts": 1797728315.576665,
+  "count": 1935
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/v2ray_hidify.yaml": {
+  "ts": 1797728315.5766704,
+  "count": 83
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/free18.yaml": {
+  "ts": 1797728315.576674,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/itsyebekhe/PSG/subscriptions/clash/vmess.yaml": {
+  "ts": 1797728315.5766878,
+  "count": 22
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/Surfboardv2ray_mahsa.yaml": {
+  "ts": 1797728315.5766914,
+  "count": 4
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/yebekhe_vpn-fail.yaml": {
+  "ts": 1797728315.576695,
+  "count": 0
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/itsyebekhe/PSG/subscriptions/clash/vmess_domain.yaml": {
+  "ts": 1797728315.5766988,
+  "count": 12
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/shabane/_merged.yaml": {
+  "ts": 1797728315.5767016,
+  "count": 126
+ },
+ "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/roosterkid/openproxylist/V2RAY_BASE64.txt.yaml": {
+  "ts": 1797728315.5767043,
+  "count": 143
  }
 }
